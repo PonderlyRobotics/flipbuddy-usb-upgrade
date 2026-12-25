@@ -1372,6 +1372,7 @@ do_flash() {
   read_chip_mac || exit 1
   save_secrets || exit 1
   confirm_upgrade
+  check_release >/dev/null
   if ! step_text "Erasing the cube." "${ESP[@]}" --chip "$EXPECTED_CHIP" --port "$PORT" --baud 460800 erase-flash >/dev/null; then
     echo "The erase did not finish." >&2
     echo "The saved join password and account are still on this computer." >&2

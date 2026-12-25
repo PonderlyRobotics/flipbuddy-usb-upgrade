@@ -96,3 +96,9 @@ A person follows the steps above. Use this section only when you were asked to u
 7. Do not print the join password, the Wi-Fi password, or the cube account.
 8. Do not edit files in this folder. If the script says the folder is damaged or incomplete, stop and ask for a new zip.
 9. The cube may sleep and the USB port may disappear for a short time. If the script stopped before the complete line, wait for the port and run the same command again.
+
+## Notice
+
+This package is a customer update for a cube you already have, and it is not the open-source kit.
+
+FlipBuddy manual-upgrade package. Copyright 2025-2026 Ponderly Robotics. This repository is a customer update for a cube you already have. It is not a source release. You may download it and run upgrade.sh on your own cube. You may not extract, republish, or sell the firmware image or the bytecode as a separate work. The image embeds a MicroPython runtime and ESP-IDF pieces, which stay under their upstream licenses. MicroPython is primarily MIT. Do not describe the whole .bin as original FlipBuddy MIT-only code.
