@@ -204,7 +204,9 @@ def check_tag(version: str) -> None:
         return
     tag = ref[len("refs/tags/") :]
     expected = "427-" + version
-    if tag != expected:
+    suffix = tag[len(expected) + 1 :] if tag.startswith(expected + "-") else ""
+    same_image = tag == expected or (suffix.isdigit() and suffix != "0")
+    if not same_image:
         fail(f"The tag is {tag}, not {expected}.")
 
 

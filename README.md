@@ -7,32 +7,35 @@ Use these steps when the cube does not update by itself.
 This update is for a cube you already have.
 It is not the open-source kit.
 
-The update file is `FlipBuddy-0.7.7-offer.zip`.
+The update file is `FlipBuddy-0.7.7-offer-2.zip`.
 That zip contains `upgrade.sh`.
+The program in the zip is the same 0.7.7-offer program.
 You do not need a GitHub account.
 
 ## Get the zip
 
-If `FlipBuddy-0.7.7-offer.zip` is already on this computer, go to "Open the zip".
+If `FlipBuddy-0.7.7-offer-2.zip` is already on this computer, go to "Open the zip".
 
-1. Open this link in your browser: https://github.com/PonderlyRobotics/flipbuddy-usb-upgrade/releases/download/427-0.7.7-offer/FlipBuddy-0.7.7-offer.zip
+1. Open this link in your browser: https://github.com/PonderlyRobotics/flipbuddy-usb-upgrade/releases/download/427-0.7.7-offer-2/FlipBuddy-0.7.7-offer-2.zip
 2. Do not click the green Code button.
 3. Do not click Download ZIP.
 4. Do not download Source code (zip).
 5. Do not download Source code (tar.gz).
 6. Wait until the download finishes.
 7. Find the file in your downloads folder.
-8. Keep the file only when its name is `FlipBuddy-0.7.7-offer.zip`.
+8. Keep the file only when its name is `FlipBuddy-0.7.7-offer-2.zip`.
 9. Delete the file if the name is `flipbuddy-usb-upgrade-main.zip`.
 10. Delete the file if the name is `flipbuddy-usb-upgrade-427-0.7.7-offer.zip`.
-11. Delete the file if the name ends with `.tar.gz`.
-12. If you deleted the file, open the link in step 1 again.
-13. Stop if the name is still not `FlipBuddy-0.7.7-offer.zip`.
-14. Do not unzip a file with a different name.
+11. Delete the file if the name is `flipbuddy-usb-upgrade-427-0.7.7-offer-2.zip`.
+12. Delete the file if the name is `FlipBuddy-0.7.7-offer.zip`.
+13. Delete the file if the name ends with `.tar.gz`.
+14. If you deleted the file, open the link in step 1 again.
+15. Stop if the name is still not `FlipBuddy-0.7.7-offer-2.zip`.
+16. Do not unzip a file with a different name.
 
 ## Open the zip
 
-1. Unzip `FlipBuddy-0.7.7-offer.zip`.
+1. Unzip `FlipBuddy-0.7.7-offer-2.zip`.
 2. Leave every file in that folder.
 3. Do not rename a file.
 4. Do not move `upgrade.sh` out of that folder.
@@ -156,7 +159,7 @@ Before the script erases the cube:
 - "The script could not read the cube identity." The cube was not changed.
 - "The script could not save the cube join password." Leave the cube plugged in. Run `bash upgrade.sh` again.
 - "The script could not save the home Wi-Fi and the cube account." Leave the cube plugged in. Run `bash upgrade.sh` again.
-- "This folder is damaged or incomplete." Download `FlipBuddy-0.7.7-offer.zip` again. Do not continue with the old folder.
+- "This folder is damaged or incomplete." Download `FlipBuddy-0.7.7-offer-2.zip` again. Do not continue with the old folder.
 - "Stopped. The cube was not changed." You did not type `UPGRADE`. Run `bash upgrade.sh` again.
 
 After the script starts to erase the cube:
