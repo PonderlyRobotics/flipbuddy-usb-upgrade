@@ -1,0 +1,7 @@
+# FlipBuddy update files.
+# Leave this file as it is.
+0.7.7-offer main.py 0ec8ccf9491a18638ce3c9b043f57375cfaba033f84ab4d5a6b6bd055f09b48a files/main.py
+0.7.7-offer fb_main.mpy 6b14afc0d7f24710e42c39950dfdf48485b9f555b5a7f4dee4212da6f5f336fb files/fb_main.mpy
+0.7.7-offer som_power.py 698bd95bd01638af7fc8e633c8a4319fd7fc4ec89e99fc362c81f3d9748ba999 files/som_power.py
+0.7.7-offer settings.py 8bdfd885f26cd902789665731c53ab92d6544b95d9a4a11b9c8f4669b3630a6c files/settings.py
+0.7.7-offer off_check.py d6ac5a12ceaabdfc2fcd5c7782f72620b5f521a3738b2aa11963b6f70a912e3a files/off_check.py
